@@ -11,7 +11,7 @@ Two scrits:
 * encrypt.ebs
  * Default volume_path: /var/lib/elkarbackup/Dropbox
  * Default volume_mount: /mnt/elkarbackup-encrypt
- * Copy data from: upload-dir/<client-id>/<job-id>
+ * Copy data from: upload-dir/[client-id]/[job-id]
 * dropbox.ebs
  * Default dropbox_home: /var/lib/elkarbackup/Dropbox
  * Default dropboxd_bin: /var/lib/elkarbackup/.dropbox-dist/dropboxd
